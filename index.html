@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Something For You</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<main>
+
+    <!-- =========================
+         STARTING SCREEN
+    ========================== -->
+
+    <section id="nameScreen" class="screen active">
+
+        <div class="glass-card intro-card">
+
+            <div class="small-symbol">🧿</div>
+
+            <p class="eyebrow">
+                A little surprise
+            </p>
+
+            <h1>
+                Before we begin...
+            </h1>
+
+            <p class="description">
+                Please enter your name so I can make sure this surprise reached the right person.
+            </p>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Your name..."
+                autocomplete="off"
+            >
+
+            <button id="nameContinue" class="gold-button">
+                Continue
+            </button>
+
+            <p class="creator">
+                Created by <strong>Aryan Negi</strong>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOR YOU SCREEN
+    ========================== -->
+
+    <section id="forScreen" class="screen">
+
+        <div class="simple-content">
+
+            <div class="small-symbol">🧿</div>
+
+            <p class="eyebrow">
+                This is for you
+            </p>
+
+            <h1 id="forHerText"></h1>
+
+            <div class="thin-line"></div>
+
+            <p class="soft-text">
+                Take a moment. There's something waiting for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HEART SCREEN
+    ========================== -->
+
+    <section id="heartScreen" class="screen">
+
+        <div class="heart-wrapper">
+
+            <div class="glowing-heart">
+                ♥
+            </div>
+
+            <p class="heart-text">
+                Something from the heart...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ENVELOPE
+    ========================== -->
+
+    <section id="envelopeScreen" class="screen">
+
+        <div class="envelope-area">
+
+            <p class="eyebrow">
+                A letter, just for you
+            </p>
+
+            <div id="envelope" class="envelope closed">
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-paper"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="wax-seal">
+                    🧿
+                </div>
+
+            </div>
+
+            <p id="envelopeHint" class="tap-hint">
+                Tap the envelope
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FIRST LETTER
+    ========================== -->
+
+    <section id="letterScreen" class="screen">
+
+        <div class="letter-card">
+
+            <div class="letter-corner">
+                🧿
+            </div>
+
+            <p class="letter-label">
+                A LETTER FOR YOU
+            </p>
+
+            <div
+                id="firstLetterText"
+                class="letter-text">
+            </div>
+
+            <button
+                id="letterContinue"
+                class="gold-button hidden">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HONEST QUESTION INTRO
+    ========================== -->
+
+    <section id="honestScreen" class="screen">
+
+        <div class="glass-card">
+
+            <div class="small-symbol">
+                🧿
+            </div>
+
+            <p class="eyebrow">
+                Just one thing...
+            </p>
+
+            <h1>
+                Can I ask you something?
+            </h1>
+
+            <p class="description">
+                No pressure. Just answer honestly.
+            </p>
+
+            <button
+                id="honestContinue"
+                class="gold-button">
+                Okay
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         QUESTIONS
+    ========================== -->
+
+    <section id="questionScreen" class="screen">
+
+        <div class="glass-card question-card">
+
+            <p
+                id="questionNumber"
+                class="question-number">
+                Question 1
+            </p>
+
+            <div class="small-symbol">
+                🧿
+            </div>
+
+            <h1 id="questionText"></h1>
+
+
+            <!-- TEXT ANSWER -->
+
+            <div id="textAnswerBox">
+
+                <textarea
+                    id="answerInput"
+                    placeholder="Write your answer...">
+                </textarea>
+
+                <button
+                    id="answerContinue"
+                    class="gold-button">
+                    Continue
+                </button>
+
+            </div>
+
+
+            <!-- YES / NO -->
+
+            <div
+                id="yesNoBox"
+                class="yes-no-box hidden">
+
+                <button
+                    id="questionYes"
+                    class="choice-button">
+                    Yes ❤️
+                </button>
+
+                <button
+                    id="questionNo"
+                    class="choice-button">
+                    No
+                </button>
+
+            </div>
+
+
+            <!-- SORRY -->
+
+            <div
+                id="sorryBox"
+                class="sorry-box hidden">
+
+                <p>
+                    I'm sorry for my behaviour.
+                </p>
+
+                <p class="small-soft">
+                    I never wanted to hurt you.
+                </p>
+
+                <button
+                    id="sorryContinue"
+                    class="gold-button">
+                    Continue
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CAN I TELL YOU
+    ========================== -->
+
+    <section id="tellScreen" class="screen">
+
+        <div class="glass-card">
+
+            <div class="big-heart">
+                ♥
+            </div>
+
+            <h1>
+                Can I tell you something?
+            </h1>
+
+            <p class="description">
+                Something I've wanted to say for a while.
+            </p>
+
+            <div class="yes-no-box">
+
+                <button
+                    id="tellYes"
+                    class="choice-button">
+                    Yes
+                </button>
+
+                <button
+                    id="tellNo"
+                    class="choice-button">
+                    No
+                </button>
+
+            </div>
+
+
+            <div
+                id="rudeBox"
+                class="sorry-box hidden">
+
+                <p>
+                    Tum itni bhi rude nahi ho, cutie 😄
+                </p>
+
+                <p class="small-soft">
+                    To mujhe kehne do, please? ❤️
+                </p>
+
+                <button
+                    id="rudeOk"
+                    class="gold-button">
+                    Okay
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PERSONAL MESSAGE
+    ========================== -->
+
+    <section id="messageScreen" class="screen">
+
+        <div class="letter-card">
+
+            <div class="letter-corner">
+                🧿
+            </div>
+
+            <p class="letter-label">
+                SOMETHING I WANTED TO SAY
+            </p>
+
+            <div
+                id="personalMessageText"
+                class="letter-text">
+            </div>
+
+            <button
+                id="personalMessageContinue"
+                class="gold-button hidden">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         GIFT BOX
+    ========================== -->
+
+    <section id="giftScreen" class="screen">
+
+        <div class="gift-container">
+
+            <div class="small-symbol">
+                🧿
+            </div>
+
+            <p class="eyebrow">
+                One last little surprise
+            </p>
+
+            <h1 class="gift-title">
+                A little something for you
+            </h1>
+
+            <p class="gift-subtitle">
+                I kept this little surprise just for you.
+            </p>
+
+
+            <div id="giftBox">
+
+                <div class="gift-lid"></div>
+
+                <div class="gift-body"></div>
+
+                <div class="gift-ribbon-vertical"></div>
+
+                <div class="gift-ribbon-horizontal"></div>
+
+                <div class="gift-bow left"></div>
+
+                <div class="gift-bow right"></div>
+
+                <div class="gift-knot"></div>
+
+            </div>
+
+            <p id="giftHint" class="tap-hint">
+                Tap to open
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROPOSAL LETTER
+    ========================== -->
+
+    <section id="proposalLetterScreen" class="screen">
+
+        <div class="letter-card proposal-letter">
+
+            <div class="letter-corner">
+                🧿
+            </div>
+
+            <p class="letter-label">
+                FROM MY HEART
+            </p>
+
+            <div
+                id="proposalLetterText"
+                class="letter-text">
+            </div>
+
+            <button
+                id="proposalContinue"
+                class="gold-button hidden">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROPOSAL
+    ========================== -->
+
+    <section id="proposalScreen" class="screen">
+
+        <div class="glass-card proposal-card">
+
+            <div class="proposal-symbol">
+                🧿
+            </div>
+
+            <p class="eyebrow">
+                One question
+            </p>
+
+            <h1>
+                Will you be my partner?
+            </h1>
+
+            <p class="description">
+                Whatever your answer, thank you for reading everything till here. ❤️
+            </p>
+
+            <div class="yes-no-box">
+
+                <button
+                    id="proposalYes"
+                    class="choice-button">
+                    Yes ❤️
+                </button>
+
+                <button
+                    id="proposalNo"
+                    class="choice-button">
+                    No
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         YES SCREEN
+    ========================== -->
+
+    <section id="yesScreen" class="screen">
+
+        <div class="glass-card success-card">
+
+            <div class="success-heart">
+                ♥
+            </div>
+
+            <p class="eyebrow">
+                That means a lot. ❤️
+            </p>
+
+            <h1>
+                🌹I LOVE YOU🌹
+            </h1>
+
+            <p class="description">
+                I have one last thing to say.
+            </p>
+
+            <button
+                id="yesContinue"
+                class="gold-button">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         REPLY SCREEN
+    ========================== -->
+
+    <section id="replyScreen" class="screen">
+
+        <div class="glass-card">
+
+            <div class="small-symbol">
+                🧿
+            </div>
+
+            <p class="eyebrow">
+                One last little thing
+            </p>
+
+            <h1>
+                Leave me a message
+            </h1>
+
+            <p class="description">
+                Anything you want to say.
+            </p>
+
+            <textarea
+                id="herMessage"
+                placeholder="Write something...">
+            </textarea>
+
+            <button
+                id="sendMessage"
+                class="gold-button">
+                Send ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VIDEO INTRO
+    ========================== -->
+
+    <section id="videoIntroScreen" class="screen">
+
+        <div class="video-intro-card">
+
+            <div class="small-symbol">
+                🧿
+            </div>
+
+            <p class="eyebrow">
+                Before you leave
+            </p>
+
+            <h1>
+                Before you leave this website,
+                <br>
+                there's one last thing...
+            </h1>
+
+            <div class="thin-line"></div>
+
+            <p class="video-intro-text">
+                This is for you. ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VIDEO
+    ========================== -->
+
+    <section id="videoScreen" class="screen">
+
+        <div class="video-card">
+
+            <p class="eyebrow">
+                Just for you
+            </p>
+
+            <video
+                id="surpriseVideo"
+                controls
+                playsinline
+                preload="auto">
+
+                <source
+                    src="video/for u.mp4"
+                    type="video/mp4">
+
+                Your browser does not support video playback.
+
+            </video>
+
+            <button
+                id="videoContinue"
+                class="gold-button hidden">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FINAL PAGE
+    ========================== -->
+
+    <section id="finalScreen" class="screen">
+
+        <div class="final-card">
+
+            <div class="final-heart">
+                ♥
+            </div>
+
+            <p class="eyebrow">
+                A final note
+            </p>
+
+            <h1>
+                Thank you for coming into my life
+            </h1>
+
+            <div class="final-line"></div>
+
+            <p class="final-message">
+                Thank you for coming into my life and making it a little better.
+            </p>
+
+            <p class="final-message small-final">
+                Whatever happens next, I'm genuinely grateful for you.
+            </p>
+
+            <div class="final-sign">
+                — Aryan
+            </div>
+
+            <div class="creator-final">
+                Created by Aryan Negi
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================
+     BACKGROUND SONG
+========================== -->
+
+<audio
+    id="loveSong"
+    preload="auto"
+    src="music/Navjot Ahuja - Khat (Official Audio).mp3">
+</audio>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
